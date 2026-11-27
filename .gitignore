@@ -14,3 +14,6 @@ brand-work/**/sets/*/card.html
 brand-work/**/review.png
 brand-work/**/logo-sheet.png
 brand-work/**/board.html
+
+# 도메인 루트 저장소(doodle30/doodle30.github.io)는 별도 git 저장소
+root-site/
