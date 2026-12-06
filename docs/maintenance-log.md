@@ -11,6 +11,11 @@
 
 ---
 
+## 2026-12-07 — 구축 — 「흑철 용병단」(Iron Writ) 개인정보처리방침 페이지 (아직 배포 안 함, 사용자 승인 대기)
+- 무엇을: `legal/ko/ironwrit-privacy.md`(원본 `D:\Games\Mobile\iron-writ\docs\store\PRIVACY-POLICY.md` 1.0용 본문, 개발자 MowgliGames·시행일 2026-12-07·문의처 채움) → `/ko/games/ironwrit/privacy/`. `legal/en/ironwrit-privacy.md`(영어 본문, Claude 초안) → `/games/ironwrit/privacy/`. 페이지 파일 `pages/ko/games/ironwrit/privacy/index.astro`, `pages/games/ironwrit/privacy.astro`. 메뉴·푸터 미노출(빨간펜과 같게)
+- 왜: Google Play 비공개 테스트 등록에 방침 URL이 필요. 1.0은 광고·분석·결제가 없어 "수집 없음" 본문. 광고·측정을 넣는 업데이트 때 개정 예정
+- 검증: `verify`·`verify:pages` 통과(오류 0, 경고 0). 빌드 결과에 두 페이지 생성 확인
+
 ## 2026-11-14 — 수정 — Google Search Console 소유권 확인 메타 태그 추가
 - 무엇을: `site/src/layouts/Base.astro` `<head>`에 `<meta name="google-site-verification" ...>` 한 줄. 모든 페이지(영어·한국어)에 들어감
 - 왜: Google Play Console 개발자 프로필의 웹사이트(`https://doodle30.github.io/Homepage/`) 인증은 Search Console 소유자 확인을 거친다. URL 접두어 속성 + HTML 태그 방식(github.io라 DNS 방식 불가). 태그를 지우면 인증이 풀린다
