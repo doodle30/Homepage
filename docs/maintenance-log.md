@@ -11,6 +11,12 @@
 
 ---
 
+## 2026-12-15 — 수정 — 「흑철 용병단」(Iron Writ) 개인정보처리방침을 1.1 본문으로 교체 (광고·측정 있음)
+- 무엇을: `legal/ko/ironwrit-privacy.md`, `legal/en/ironwrit-privacy.md` 본문 전체를 원본 `D:\Games\Mobile\iron-writ\docs\store\PRIVACY-POLICY-1.1.md` 로 교체. 시행일 2026-12-15, 문의처는 이전과 같음. 주소는 그대로
+- 왜: 게임 1.1에 보상형 광고(AdMob)와 이용 통계(Firebase)가 들어감. Play Console 선언을 고치고 1.1을 올리기 전에 방침을 먼저 바꿔야 함 (2026-12-15 사용자 승인)
+- 참고: 12-07 시행본(1.0)은 별도 보관 페이지를 만들지 않음. 커밋 `1b0c590`에 남아 있음
+- 검증: `verify`·`verify:pages` 통과(오류 0, 경고 0)
+
 ## 2026-12-07 — 구축 — 「흑철 용병단」(Iron Writ) 개인정보처리방침 페이지 (아직 배포 안 함, 사용자 승인 대기)
 - 무엇을: `legal/ko/ironwrit-privacy.md`(원본 `D:\Games\Mobile\iron-writ\docs\store\PRIVACY-POLICY.md` 1.0용 본문, 개발자 MowgliGames·시행일 2026-12-07·문의처 채움) → `/ko/games/ironwrit/privacy/`. `legal/en/ironwrit-privacy.md`(영어 본문, Claude 초안) → `/games/ironwrit/privacy/`. 페이지 파일 `pages/ko/games/ironwrit/privacy/index.astro`, `pages/games/ironwrit/privacy.astro`. 메뉴·푸터 미노출(빨간펜과 같게)
 - 왜: Google Play 비공개 테스트 등록에 방침 URL이 필요. 1.0은 광고·분석·결제가 없어 "수집 없음" 본문. 광고·측정을 넣는 업데이트 때 개정 예정
