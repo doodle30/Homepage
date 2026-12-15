@@ -11,6 +11,12 @@
 
 ---
 
+## 2026-12-15 — 구축 — 유튜브 업로드 도구 yt-uploader 개인정보처리방침 페이지 추가·배포
+- 무엇을: `/tools/yt-uploader/privacy`, `/ko/tools/yt-uploader/privacy` (본문 `legal/<언어>/yt-uploader-privacy.md`). 메뉴에는 연결하지 않음
+- 왜: Google OAuth 앱을 "테스트 중"에서 게시로 바꿔 7일마다 로그인이 풀리는 문제를 없애려고 (2026-12-15 사용자 승인)
+- 참고: 본문은 Claude 초안
+- 검증: `verify`·`verify:pages` 통과
+
 ## 2026-12-15 — 수정 — 「흑철 용병단」(Iron Writ) 개인정보처리방침을 1.1 본문으로 교체 (광고·측정 있음)
 - 무엇을: `legal/ko/ironwrit-privacy.md`, `legal/en/ironwrit-privacy.md` 본문 전체를 원본 `D:\Games\Mobile\iron-writ\docs\store\PRIVACY-POLICY-1.1.md` 로 교체. 시행일 2026-12-15, 문의처는 이전과 같음. 주소는 그대로
 - 왜: 게임 1.1에 보상형 광고(AdMob)와 이용 통계(Firebase)가 들어감. Play Console 선언을 고치고 1.1을 올리기 전에 방침을 먼저 바꿔야 함 (2026-12-15 사용자 승인)
